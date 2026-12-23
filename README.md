@@ -11,6 +11,7 @@ Oryginalna, statyczna aplikacja PWA do nauki gry w szachy po polsku. Działa na 
 - Import/eksport PGN i FEN, historia partii, statystyki, XP, misje i seria dni.
 - Pełny kurs od zera do zaawansowanego: 24 lekcje w 4 poziomach, ćwiczenia na planszy, quizy i zapis postępu.
 - Trener podczas gry: podpowiedź od razu, po 10/20/30 sekundach, tylko na przycisk albo wyłączona; pokazuje sugerowany ruch, kandydatury i zagrożenia bez wykonywania ruchu za gracza.
+- Ocena ruchu gracza przeciw komputerowi: dobry ruch / niedokładność / błąd / poważny błąd na podstawie oceny silnika przed i po ruchu, przyczyna prostym językiem (oddana figura, mata, utrata piona, odsłonięty król, przeoczony lepszy ruch), lepsza alternatywa i konsekwencja oraz wybór: cofnij i spróbuj jeszcze raz albo graj dalej mimo błędu. Ustawienia: każdy ruch / tylko niedokładności i błędy / wyłączona.
 - Motywy planszy, dźwięki, instalacja jako aplikacja i tryb offline.
 
 ## Uruchomienie
