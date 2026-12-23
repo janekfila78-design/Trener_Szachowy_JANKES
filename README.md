@@ -1,0 +1,18 @@
+# Trener Szachowy JANKES
+
+Oryginalna, statyczna aplikacja PWA do nauki gry w szachy po polsku. Działa na telefonie i komputerze, bez backendu i bez kosztów. Po pierwszym otwarciu działa offline.
+
+## Funkcje
+- Pełna legalna szachownica: roszada, bicie w przelocie, promocja, szach, mat i pat (chess.js).
+- Gra przeciw lokalnemu silnikowi na 4 poziomach, białymi lub czarnymi.
+- Zegary bullet/blitz/rapid z przyrostem, analiza, ocena pozycji i podpowiedź.
+- Taktyka: maty, widełki, związania, obrona, promocja, zeszyt błędów i powtórki.
+- Debiuty i własny repertuar, końcówki, koordynaty i wizualizacja.
+- Import/eksport PGN i FEN, historia partii, statystyki, XP, misje i seria dni.
+- Motywy planszy, dźwięki, instalacja jako aplikacja i tryb offline.
+
+## Uruchomienie
+Otwórz `index.html` przez GitHub Pages albo dowolny statyczny serwer.
+
+## Ograniczenia
+Silnik działa lokalnie w przeglądarce i nie jest Stockfishem. Gra online z ludźmi wymagałaby osobnego serwera/konta.
